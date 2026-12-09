@@ -1,32 +1,23 @@
 ---
-# preview details
 layout: works-single
 title: Traducsim - Traduceri
-description: "Traducsim - Traduceri: 15% pentru traducerile autorizate/legalizate Engleza/Romana si Romana/Engleza - 15% reducere pentru intrepretariat in limba Engleza"
+description: 'Traducsim - Traduceri: 15% reducere pentru traducerile autorizate/legalizate Engleză/Română și Română/Engleză'
 category: Alte servicii
 category_slug: alte-servicii
 location: Craiova
 location_slug: craiova
 image: assets/img/logos/traducsim.png
-short_description: "- 15% pentru traducerile autorizate/legalizate Engleza/Romana si Romana/Engleza <br> - 15% reducere pentru intrepretariat in limba Engleza."
-
-# full details
+short_description: 15% reducere pentru traducerile autorizate/legalizate Engleză/Română și Română/Engleză
 live_preview: https://biroul-cu-traduceri.ro
 info:
-  - label: Reducere
-    value: 15% reducere
-
-  - label: Telefon
-    value: 0723748833 
-
-  - label: Website
-    value: https://biroul-cu-traduceri.ro
-
+- label: Reducere
+  value: 15%
+- label: Telefon
+  value: <a href="tel:+40723748833">0723748833</a>
+- label: Email
+  value: <a href="mailto:office@biroul-cu-traduceri.ro">office@biroul-cu-traduceri.ro</a>
 description1:
-  show: yes
-  title: "- 15% pentru traducerile autorizate/legalizate Engleza/Romana si Romana/Engleza
-  <br> - 15% reducere pentru intrepretariat in limba Engleza."
-  text: "<p>.</p>
-  "
-
+  show: true
+  title: 15% reducere pentru traducerile autorizate/legalizate Engleză/Română și Română/Engleză
+  text1: <ul><li>15% reducere pentru traducerile autorizate/legalizate Engleză/Română și Română/Engleză</li><li>15% reducere pentru interpretariat in limba Engleză</li></ul>
 ---

@@ -1,32 +1,26 @@
 ---
-# preview details
 layout: works-single
 title: Kuhl Kiddo
-description: "Kuhl Kiddo: 2 intrări gratuite pe luna la locul de joacă - 2 accese gratuite la locul de joacă pentru petrecerile organizate în cadrul Kuhl Kiddo"
+description: 'Kuhl Kiddo: 2 intrări gratuite pe luna la locul de joacă'
 category: Timp liber
 category_slug: timp-liber
 location: Craiova
 location_slug: craiova
 image: assets/img/logos/kuhl.png
-short_description: "- 2 intrări gratuite pe luna la locul de joacă
-  <br> - 2 accese gratuite la locul de joacă pentru petrecerile organizate în cadrul Kuhl Kiddo"
-
-# full details
-live_preview: https://kuhlkiddo.ro/
+short_description: 2 intrări gratuite pe luna la locul de joacă
+live_preview: https://kuhlplayground.ro/
 info:
-  - label: Gratuit
-    value: 2 intrari / luna
-
-  - label: Contact
-    value: <a href="https://kuhlkiddo.ro/" target="_blank">Website</a>
-
-
+- label: Reducere
+  value: Gratuit
+- label: Telefon
+  value: <a href="tel:+40771049044">0771 049 044</a>
+- label: Website
+  value: <a href="https://kuhlplayground.ro/" target="_blank" rel="noopener">kuhlplayground.ro</a>
+- label: Gratuit
+  value: 2 intrari / luna
 description1:
-  show: yes
-  title: "- 2 intrări gratuite pe luna la locul de joacă
-  <br> - 2 accese gratuite la locul de joacă pentru petrecerile organizate în cadrul Kuhl Kiddo"
-  text: "<p>.</p>
-  "
-
+  show: true
+  title: 2 intrări gratuite pe luna la locul de joacă
+  text1: <ul><li>2 intrări gratuite pe luna la locul de joacă</li><li>2 accese gratuite la locul de joacă pentru petrecerile organizate în cadrul Kuhl Kiddo</li></ul>
 ---
 

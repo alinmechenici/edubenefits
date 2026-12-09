@@ -1,28 +1,24 @@
 ---
-# preview details
 layout: works-single
 title: STEINER CENTRU DENTAR
-description: "STEINER CENTRU DENTAR: 10% reducere la toate tratamentele si 5% din pret este redirectionat catre Scoala Romano-Britanica"
+description: 'STEINER CENTRU DENTAR: 10% reducere la toate tratamentele'
 category: Sanatate
 category_slug: sanatate
 location: Oltenia
 location_slug: craiova
 image: assets/img/logos/steiner.png
-short_description: 10% reducere la toate tratamentele si 5% din pret este redirectionat catre Scoala Romano-Britanica
-
-
-# full details
+short_description: 10% reducere la toate tratamentele
 live_preview: https://implantstoma.ro/
 info:
-  - label: Reducere
-    value: 5%
-
-  - label: Contact
-    value: https://implantstoma.ro/
-
+- label: Reducere
+  value: 10%
+- label: Telefon
+  value: <a href="tel:+40754675268">0754 675 268</a>
+- label: Website
+  value: <a href="https://implantstoma.ro/" target="_blank" rel="noopener">implantstoma.ro</a>
 description1:
-  show: yes
-  title:  "5% reducere la toate tratamentele si 5% din pret este redirectionat catre Scoala Romano-Britanica."
-  text: "<p>.</p>"
+  show: true
+  title: 10% reducere la toate tratamentele
+  text1: <p>10% reducere la toate tratamentele</p>
 ---
 

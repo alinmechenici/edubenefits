@@ -1,28 +1,24 @@
 ---
-# preview details
 layout: works-single
 title: ROYAL HOUSE OF BEAUTY
-description: "ROYAL HOUSE OF BEAUTY: 20% reducere la abonamentele de remodelare corporala 20% reducere la abonamentele de epilare cu laser 30% reducere la…"
+description: 'ROYAL HOUSE OF BEAUTY: 20% reducere la abonamentele de remodelare corporala'
 category: Infrumusetare
 category_slug: infrumusetare
 location: Oltenia
 location_slug: craiova
 image: assets/img/logos/royalhouse.png
-short_description: "20% reducere la abonamentele de remodelare corporala <br> 20% reducere la abonamentele de epilare cu laser <br> 30% reducere la procedurile de micropigmentare"
-
-
-# full details
+short_description: 20% reducere la abonamentele de remodelare corporala
 live_preview: https://www.facebook.com/royalhousebeauty/
 info:
-  - label: Reducere
-    value: 20%
-
-  - label: Contact
-    value: https://www.facebook.com/royalhousebeauty/
-
+- label: Reducere
+  value: până la 30%
+- label: Telefon
+  value: <a href="tel:+40769730311">0769730311</a>
+- label: Website
+  value: <a href="https://www.facebook.com/royalhousebeauty/" target="_blank" rel="noopener">Facebook</a>
 description1:
-  show: yes
-  title:  "20% reducere la abonamentele de remodelare corporala <br> 20% reducere la abonamentele de epilare cu laser <br> 30% reducere la procedurile de micropigmentare"
-  text: "<p>.</p>"
+  show: true
+  title: 20% reducere la abonamentele de remodelare corporala
+  text1: <ul><li>20% reducere la abonamentele de remodelare corporala</li><li>20% reducere la abonamentele de epilare cu laser</li><li>30% reducere la procedurile de micropigmentare</li></ul>
 ---
 

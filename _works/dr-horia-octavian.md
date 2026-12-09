@@ -1,28 +1,25 @@
 ---
-# preview details
 layout: works-single
 title: DR. HORIA OCTAVIAN  MANOLEA SERVICII STOMATOLOGICE
-description: "DR. HORIA OCTAVIAN MANOLEA SERVICII STOMATOLOGICE: 10% reducere pentru tratamente. Consultație gratuită"
+description: 'DR. HORIA OCTAVIAN  MANOLEA SERVICII STOMATOLOGICE: 10% reducere pentru tratamente'
 category: Sanatate
 category_slug: sanatate
 location: Oltenia
 location_slug: craiova
-image: assets/img/logos/edubenefits.png # horiaoctavian.png #  https://drive.google.com/file/d/1wwPeaxK7LD-YIWgBYznyzPzvASM0b4hQ/view?usp=share_link
-short_description:  10% reducere pentru tratamente. Consultație gratuită
-
-# full details
+image: assets/img/logos/edubenefits.png
+short_description: 10% reducere pentru tratamente
 live_preview: https://doctormanolea.ro
 info:
-  - label: Reducere
-    value: 10%
-
-  - label: Contact
-    value: https://www.doctormanolea.ro / stomatologie@doctormanolea.ro
-
+- label: Reducere
+  value: 10%
+- label: Telefon
+  value: <a href="tel:+40771597493">0771 597 493</a>
+- label: Email
+  value: <a href="mailto:stomatologie@doctormanolea.ro">stomatologie@doctormanolea.ro</a>
 description1:
-  show: yes
-  title:  "10% reducere pentru tratamente. Consultație gratuită"
-  text: "<p>.</p>"
+  show: true
+  title: 10% reducere pentru tratamente
+  text1: <ul><li>10% reducere pentru tratamente</li><li>Consultație gratuită</li></ul>
 ---
 
 

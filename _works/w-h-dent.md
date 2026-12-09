@@ -1,32 +1,24 @@
 ---
-# preview details
 layout: works-single
-title:  W&H Dent
-description: "W&H Dent: consultatie si plan de tratament complet, 5% reducere pentru oricare din servicii"
+title: W&H Dent
+description: 'W&H Dent: 1x consultatie+plan de tratament complet+igienizare/an'
 category: Sanatate
 category_slug: sanatate
 location: Oltenia
 location_slug: craiova
 image: assets/img/logos/w-d-dent.jpg
-short_description: "<p>- consultatie si plan de tratament complet, 5% reducere pentru oricare din servicii.</p>"
-
-# full details
-live_preview: {website}
+short_description: 1x consultatie+plan de tratament complet+igienizare/an
+live_preview: https://whdent.ro/
 info:
-  - label: Reducere
-    value: 10-15%
-
-  - label: Contact
-    value: 0758.284.518
-
-  - label: Website
-    value: https://whdentstoma.com
-
+- label: Reducere
+  value: 5%
+- label: Telefon
+  value: <a href="tel:+40758284518">0758.284.518</a>
+- label: Website
+  value: <a href="https://whdent.ro/" target="_blank" rel="noopener">whdent.ro</a>
 description1:
-  show: yes
-  title: "<p> - 1 x consultatie+plan de tratament complet + igienizare/an. 
-  - 5% reducere pentru oricare din serviciile oferite de clinica noastra la ambele puncte de lucru W&H DENT Craiova , Branesti.
-  - Posesorii de carduri beneficiaza de investigatie radiologica gratuita la punctul de lucru W&H DENT Branesti.</p>"
-  text: "<p> </p>"
+  show: true
+  title: 1x consultatie+plan de tratament complet+igienizare/an
+  text1: <ul><li>1x consultatie+plan de tratament complet+igienizare/an</li><li>5% reducere pentru oricare din serviciile oferite de clinica noastra la ambele puncte de lucru W&H DENT Craiova , Branesti</li><li>posesorii de carduri beneficiaza de investigatie radiologica gratuita la punctul de lucru W&H DENT Branesti</li></ul>
 ---
 
