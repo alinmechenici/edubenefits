@@ -1,6 +1,7 @@
 ---
 # preview details
 layout: works-single
+published: false # removed from site
 title: ASTORIA SALON - SALON DE ÎNFRUMUSEȚARE
 description: "ASTORIA SALON - SALON DE ÎNFRUMUSEȚARE: 10% reducere fata de pretul de lista la pachetele de remodelare corporala"
 category: Infrumusetare

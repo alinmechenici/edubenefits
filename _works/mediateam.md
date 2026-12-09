@@ -1,6 +1,7 @@
 ---
 # preview details
 layout: works-single
+published: false # removed from site
 title: Media Team
 description: "Media Team: 10% reducere pentru lucrari de excavare - cu buldoexcavator si miniexcavator"
 category: Constructii / amenajari

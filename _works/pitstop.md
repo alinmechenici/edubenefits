@@ -1,6 +1,7 @@
 ---
 # preview details
 layout: works-single
+published: false # removed from site
 title: PIT STOP PREMIUM
 description: "PIT STOP PREMIUM: 15% reducere la toate serviciile"
 category: Alte servicii
