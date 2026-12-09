@@ -1,30 +1,23 @@
 ---
-# preview details
 layout: works-single
 title: Logiscool Craiova
-description: "Logiscool Craiova: 10% discout la taxa lunară pentru programele educationale (se poate cumula cu alte discount-uri deja existente, in limita maxima de 15%"
+description: 'Logiscool Craiova: 10% discount la taxa lunară pentru programele educaționale (se poate cumula cu alte discount-uri deja existente, în limita maximă de 15%'
 category: Educatie
 category_slug: educatie
 location: Craiova
 location_slug: craiova
 image: assets/img/logos/logiscool.png
-short_description: "10% discout la taxa lunară pentru programele educationale (se poate cumula cu alte discount-uri deja existente, in limita maxima de 15%"
-
-# full details
-live_preview: https://www.logiscool.ro
+short_description: 10% discount la taxa lunară pentru programele educaționale (se poate cumula cu alte discount-uri deja existente, în limita maximă de 15%
+live_preview: https://www.logiscool.com/ro/
 info:
-  - label: Reducere
-    value: 10%
-
-
-  - label: Contact
-    value: <a href="https://www.logiscool.ro" target="_blank">Website</a>
-
-
+- label: Reducere
+  value: până la 15%
+- label: Telefon
+  value: <a href="tel:+40774089250">0774089250</a>
+- label: Website
+  value: <a href="https://www.logiscool.com/ro/" target="_blank" rel="noopener">logiscool.com/ro</a>
 description1:
-  show: yes
-  title: "10% discount la taxa lunară pentru programele educationale (se poate cumula cu alte discount-uri deja existente, in limita maxima de 15%"
-  text: "<p>.</p>
-  "
-
+  show: true
+  title: 10% discount la taxa lunară pentru programele educaționale (se poate cumula cu alte discount-uri deja existente, în limita maximă de 15%
+  text1: <p>10% discount la taxa lunară pentru programele educaționale (se poate cumula cu alte discount-uri deja existente, în limita maximă de 15%</p>
 ---
