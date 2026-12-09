@@ -1,6 +1,7 @@
 ---
 # preview details
 layout: works-single
+published: false # removed from site
 title: Hotul de clipe
 description: "Hotul de clipe: 10% reducere pentru pachetele de servicii foto evenimente - 10% reducere pentru sedintele foto de familie"
 category: Alte servicii
